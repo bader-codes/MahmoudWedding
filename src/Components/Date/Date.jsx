@@ -17,7 +17,7 @@ export default function Date() {
 
             <FaStarOfLife className="text-center text-amber-200 w-full my-4" />
             <div className="flex flex-col items-center justify-center">
-                <p>MON, JUNE 28</p>
+                <p>SUN, JUNE 28</p>
                 <span className="text-5xl">2026</span>
             </div>
             <FaStarOfLife className="text-center text-amber-200 w-full my-4" />

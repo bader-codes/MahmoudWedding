@@ -20,9 +20,9 @@ export default function Wedding() {
                 </h2>
 
                 <div className="flex items-center justify-center p-4">
-                    <img src="public/ring-2.png" className="w-17" alt="" />
+                    <img src="/ring-2.png" className="w-17" alt="wedding ring" />
                     <p className="text-xl text-yellow-500">THE WEDDING</p>
-                    <img src="public/ring-2.png" className="w-17" alt="" />
+                    <img src="/ring-2.png" className="w-17" alt="wedding ring" />
                 </div>
             </div>
         </motion.div >

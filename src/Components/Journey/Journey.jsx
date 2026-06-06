@@ -23,7 +23,7 @@ export default function Journey() {
                 viewport={{ once: false }}
                 className="flex items-center justify-center"
             >
-                <div className="max-w-md rounded-2xl border-x-2 mt-3 border-rose-500 bg-[#f8f4ee] px-4 py-8 text-center shadow-sm">
+                <div className="max-w-md rounded-2xl border-x-2 mt-3 border-rose-500 bg-[#e2e2e285] px-4 py-8 text-center shadow-sm">
                     <h2 className="w-full mb-3 text-xl font-serif font-semibold leading-tight text-slate-800">
                         ✨Together, forever✨
                     </h2>
