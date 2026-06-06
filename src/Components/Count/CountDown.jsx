@@ -17,7 +17,7 @@ const Item = ({ value, label }) => (
 export default function Countdown() {
   const calculateTimeLeft = () => {
     const difference =
-      new Date('2026-06-27').getTime() - new Date().getTime();
+      new Date('2026-06-28').getTime() - new Date().getTime();
 
     if (difference <= 0) {
       return {
@@ -48,10 +48,12 @@ export default function Countdown() {
 
   return (
     <motion.div
-            initial={{ y: 100, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            transition={{ duration: 0.9 }}
-            viewport={{ once: false }} className="w-full sm:w-[80%] md:w-full mx-auto rounded-2xl border my-8 border-neutral-200 p-8 text-center">
+      initial={{ y: 100, opacity: 0 }}
+      whileInView={{ y: 0, opacity: 1 }}
+      transition={{ duration: 0.9 }}
+      viewport={{ once: false }}
+      className="w-full sm:w-[80%] md:w-full mx-auto rounded-2xl border my-8 border-neutral-200 p-8 text-center"
+    >
       <h2 className="mb-8 font-semibold tracking-[6px] uppercase text-[#c79fa1]">
         Countdown To Our Big Day
       </h2>
